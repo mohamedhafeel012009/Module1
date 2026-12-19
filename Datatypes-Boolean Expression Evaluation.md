@@ -49,5 +49,8 @@ c: 2
 
 d: 9
 
+
+<img width="135" height="165" alt="Screenshot 2026-12-19 193252" src="https://github.com/user-attachments/assets/e144a551-480c-45ff-8e89-18bf12069a1e" />
+
 ## Result
 Thus, the Python program to evaluate and print Boolean and arithmetic expressions involving True and False was executed successfully.
