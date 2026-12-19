@@ -31,5 +31,8 @@ Enter a number: 7
 
 ODD
 
+
+<img width="245" height="70" alt="Screenshot 2026-12-19 193216" src="https://github.com/user-attachments/assets/cfd1962a-21b5-411b-ba60-b047067e4506" />
+
 ## Result
 Thus, the Python program to check whether a given number is even or odd using if...else statements was executed successfully.
