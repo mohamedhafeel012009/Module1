@@ -16,4 +16,7 @@ print(men_stepped_on_the_moon)
 Enter a string: Hello Python
 
 Hello Python
+
+<img width="375" height="207" alt="Screenshot 2026-12-19 193523" src="https://github.com/user-attachments/assets/383aba98-cb7b-4d39-9af0-353bf87f04cd" />
+
 ## Result
