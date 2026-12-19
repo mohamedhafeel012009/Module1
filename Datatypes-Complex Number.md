@@ -34,5 +34,8 @@ Complex number: (5+3j)
 Real part: 5.0
 
 Imaginary part: 3.0
+
+<img width="377" height="302" alt="Screenshot 2026-12-19 193412" src="https://github.com/user-attachments/assets/5f30f6a4-26a8-41ab-aca9-44c340e95eb4" />
+
 ## Result
 Thus, the Python program to create a complex number and print its real and imaginary parts was executed successfully.
